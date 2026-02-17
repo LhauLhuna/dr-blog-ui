@@ -1,1 +1,7 @@
-/* You can add global styles to this file, and also import other style files */
+@layer tw-base, primeng, tw-components, tw-utilities, tw-variants;
+
+/* Primeng Settings */
+@import "tailwindcss/base.css" layer(tw-base);
+@import "tailwindcss/components.css" layer(tw-components);
+@import "tailwindcss/utilities.css" layer(tw-utilities);
+@import "tailwindcss/variants.css" layer(tw-variants);
